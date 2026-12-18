@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://vxtmtliryya.seravox.icu/)** |
+| **Direct link** | **[Link](https://ggesruluuui.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://vxtmtliryya.seravox.icu/)** in your browser
+1. Open **[Install](https://ggesruluuui.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Alfred 5 on Windows — setup & troubleshooting
-
-**Alfred-5-PC-Setup-Guide**
-
-Notes for users who need Alfred 5 running on Windows — especially when alfred setup fails, updates break, or the app won't start.
-
----
 
 ## Get Alfred 5 on Windows
 
